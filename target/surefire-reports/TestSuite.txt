@@ -1,0 +1,20 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 4, Errors: 0, Skipped: 0, Time elapsed: 17.298 s <<< FAILURE! - in TestSuite
+Tests.LoginTest.InValidLogin  Time elapsed: 0.029 s  <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null
+	at Tests.LoginTest.InValidLogin(LoginTest.java:28)
+
+Tests.LoginTest.forgetPassword  Time elapsed: 0.005 s  <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null
+	at Tests.LoginTest.forgetPassword(LoginTest.java:41)
+
+Tests.LoginTest.ValidLogin  Time elapsed: 0.002 s  <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null
+	at Tests.LoginTest.ValidLogin(LoginTest.java:13)
+
+Tests.LogoutTest.successfulLogout  Time elapsed: 0.002 s  <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null
+	at Tests.LogoutTest.successfulLogout(LogoutTest.java:11)
+

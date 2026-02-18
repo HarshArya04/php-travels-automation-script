@@ -1,0 +1,4 @@
+# Created at 2026-02-12T13:21:31.482
+Boot Manifest-JAR contains absolute paths in classpath 'Z:\Program\JAVA\PhpTravels\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+
